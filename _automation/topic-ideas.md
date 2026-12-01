@@ -8,24 +8,6 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 ## Queue (next to publish, top first)
 
-### 4. Utah's 45% Residential Exemption on Rentals: The Declaration Landlords Forget to File
-- **Proposal type**: NEW
-- **Primary keyword**: utah residential exemption rental property
-- **Secondary keywords / LSI variants**: utah primary residential exemption, utah residential property declaration, utah 45 percent property tax exemption, primary residence declaration rental, utah county residential declaration, utah property tax rental exemption
-- **Search intent**: informational
-- **Volume gut-check**: low
-- **Competitor coverage gap**: https://tax.utah.gov/property/exemptions/primary, https://utahcounty.gov/dept/assess/Data/ResidentialExemptionExplained.pdf (government pages only; nothing from the investor side)
-- **PAA questions**:
-  1. Does a rental property qualify for Utah's primary residential exemption?
-  2. How do I file a primary residence declaration in Utah?
-  3. What is the 183-day rule for Utah's residential exemption?
-  4. Can a landlord get the 45% residential exemption on a rental home?
-- **Cluster back-link candidates**: utah-house-hacking-tax-benefits-how-to-save-money-while-building-wealth, tax-deductions-as-a-utah-real-estate-investor, effective-bookkeeping-for-utah-rental-properties
-- **Tags**: taxes, property-management
-- **Compliance exposure**: tax/legal
-- **Angle**: Long-term rentals can qualify for the 45% primary residential exemption if the tenant lives there 183+ days and the owner files a residential declaration; STRs and vacation homes can't. Covers filing in each county and the savings on a typical rental.
-- **Why it ranks**: Low competition and high value to readers; many landlords miss this, and it showcases local authority.
-
 ### 5. Renting an ADU in Utah: Owner-Occupancy Rules, Permits and the 30-Day Minimum
 - **Proposal type**: NEW
 - **Primary keyword**: utah adu rental rules
@@ -228,6 +210,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 _Entries move here after the weekly routine publishes them._
 
+- [x] 2026-11-30 - Utah Residential Exemption on Rental Property: The 45% Tax Break Landlords Miss
 - [x] 2026-11-24 - Utah Security Deposit Law: The 30-Day Rule, Deductions and Penalties for Landlords
 - [x] 2026-11-19 - DSCR Loans in Utah: How to Qualify on Rental Income Instead of W-2s
 - [x] 2026-11-19 - BRRRR in Utah: Does the Strategy Still Work With Today's Prices and Rates?
