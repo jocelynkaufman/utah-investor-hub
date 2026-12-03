@@ -29,6 +29,26 @@
       "source": "/utah-realtor-for-investors-jocelyn-kaufman/",
       "destination": "/utah-realtor-for-investors-jocelyn-stoddard/",
       "permanent": true
+    },
+    {
+      "source": "/category/real-estate-operations",
+      "destination": "/utah-real-estate-investor-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/real-estate-operations/",
+      "destination": "/utah-real-estate-investor-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/utah-real-estate-investor-blog/page/:n(\\d+)",
+      "destination": "/utah-real-estate-investor-blog/",
+      "permanent": true
+    },
+    {
+      "source": "/utah-real-estate-investor-blog/page/:n(\\d+)/",
+      "destination": "/utah-real-estate-investor-blog/",
+      "permanent": true
     }
   ]
 }
