@@ -8,24 +8,6 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 ## Queue (next to publish, top first)
 
-### 5. Renting an ADU in Utah: Owner-Occupancy Rules, Permits and the 30-Day Minimum
-- **Proposal type**: NEW
-- **Primary keyword**: utah adu rental rules
-- **Secondary keywords / LSI variants**: utah accessory dwelling unit rules, utah internal adu, utah adu owner occupancy, utah adu zoning, 30 day minimum rental utah, utah adu permit
-- **Search intent**: informational
-- **Volume gut-check**: med
-- **Competitor coverage gap**: https://le.utah.gov/xcode/Title10/Chapter21/C10-21-S303_2025110620251206.html (statute text, renumbered from 10-9a-530 in Nov 2025), https://commerce.utah.gov/?p=32391 (brief summary); existing house-hacking posts never cover the owner-occupancy rule
-- **PAA questions**:
-  1. Can you rent out an ADU in Utah?
-  2. Does Utah require owner occupancy for an ADU?
-  3. What is the minimum rental period for an ADU in Utah?
-  4. Do Utah cities allow short-term rentals in ADUs?
-- **Cluster back-link candidates**: house-hacking-in-utah-your-guide-to-profitable-investing, a-beginners-guide-to-utahs-multi-family-properties-for-house-hacking-success, maximize-cash-flow-house-hacking-in-utah
-- **Tags**: house-hacking, utah-markets
-- **Compliance exposure**: city rules
-- **Angle**: What state law makes a permitted use, what cities can still restrict (owner occupancy, rentals under 30 days, separate meters, recorded notices), how HOA limits interact, and a city-by-city "check before you buy" list for house hackers.
-- **Why it ranks**: Most sources still cite the old code section, so an updated plain-English guide can win the term.
-
 ### 6. Salt Lake City Short-Term Rental Rules: The 2026 License, 200-Night Cap and What Investors Need to Know
 - **Proposal type**: NEW
 - **Primary keyword**: salt lake city short term rental rules
@@ -210,6 +192,7 @@ Topics queued for weekly auto-articles. The weekly routine picks the TOP uncheck
 
 _Entries move here after the weekly routine publishes them._
 
+- [x] 2026-12-07 - Utah ADU Rental Rules: Owner Occupancy, Permits and Minimum Stays
 - [x] 2026-11-30 - Utah Residential Exemption on Rental Property: The 45% Tax Break Landlords Miss
 - [x] 2026-11-24 - Utah Security Deposit Law: The 30-Day Rule, Deductions and Penalties for Landlords
 - [x] 2026-11-19 - DSCR Loans in Utah: How to Qualify on Rental Income Instead of W-2s
