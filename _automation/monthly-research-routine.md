@@ -121,6 +121,8 @@ Each topic must pass ALL filters:
 
 **Quality bar: 3 strong topics beats 6 with filler.** If you can only recommend 3 defensibly, propose 3 and say so in chat.
 
+**Course fit:** tag each topic with the one free course the weekly writer should mention, or `none`. Home-buying topics (first-time buyers, down payment, loans, offers, contract deadlines, closing) → *How to Buy Your First Home in Utah*. House-hacking topics (house hacking, ADUs/basement apartments, duplex–fourplex, room rentals) → *House Hacking in Utah: Live for Less*. Landlord-operations, tax, legal, STR and market-data topics → `none`. The weekly routine links the course to `/learn-utah-real-estate/#courses`, never to learn.stoddgroup.com directly.
+
 ### STEP 4 — Post in this chat
 
 Open with:
@@ -145,6 +147,7 @@ Then for each topic, post a block like this:
 > - **Cluster back-link candidates:** `[2-3 existing slugs the weekly writer should reverse-link from]`
 > - **Tags:** `[tag1]`, `[tag2]`  *(first tag drives the hero image palette)*
 > - **Compliance exposure:** [none | tax/legal | city rules | Fair Housing | REALTOR code]
+> - **Course fit:** [How to Buy Your First Home in Utah | House Hacking in Utah: Live for Less | none]
 > - **Angle:** [2–3 sentences, 50 words max]
 > - **Why it ranks:** [one sentence]
 
@@ -173,6 +176,7 @@ Append each approved topic to `_automation/topic-ideas.md` at the END of the Que
 - **Cluster back-link candidates**: [2-3 existing slugs]
 - **Tags**: [tags]
 - **Compliance exposure**: [flag]
+- **Course fit**: [How to Buy Your First Home in Utah | House Hacking in Utah: Live for Less | none]
 - **Angle**: [2-3 sentences, 50 words max]
 - **Why it ranks**: [one sentence]
 ```
